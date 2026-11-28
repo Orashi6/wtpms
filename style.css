@@ -1,0 +1,660 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #E9E5DD;
+  color: #1C1B1A;
+  font-family: 'Poppins', Arial, sans-serif;
+  line-height: 1.55;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* Navbar */
+#navbar {
+  background-color: #245943;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  color: #E9E5DD;
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.nav-logo span {
+  font-weight: 400;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+}
+
+.nav-links a {
+  color: #E9E5DD;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+  border-bottom-color: #E9E5DD;
+  opacity: 0.9;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.menu-btn {
+  display: none;
+  color: #E9E5DD;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Hero section (Slide 1) */
+#hero {
+  background-color: #E9E5DD;
+  padding-bottom: 70px;
+}
+
+.hero-top {
+  position: relative;
+  height: 440px;
+  background-image: url('images/hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 42px;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.15) 60%, rgba(0, 0, 0, 0.25) 100%);
+}
+
+.hero-tag {
+  position: relative;
+  z-index: 2;
+  color: #E9E5DD;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-banner-wrap {
+  max-width: 1120px;
+  margin: -145px auto 0;
+  padding: 0 24px;
+  position: relative;
+  z-index: 3;
+}
+
+.hero-banner {
+  background-color: #245943;
+  color: #E9E5DD;
+  text-align: center;
+  padding: 48px 36px 40px;
+  box-shadow: 0 24px 36px -14px rgba(0, 0, 0, 0.35);
+}
+
+.hero-banner h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 74px;
+  letter-spacing: 2px;
+  line-height: 1.08;
+  margin-bottom: 14px;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+.hero-year {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 72px;
+  line-height: 1;
+  letter-spacing: 3px;
+}
+
+/* Common section styles */
+.section {
+  padding: 88px 0;
+  scroll-margin-top: 68px;
+  border-top: 1px solid rgba(36, 89, 67, 0.1);
+}
+
+.section.has-top-bar {
+  padding-top: 0;
+  border-top: none;
+}
+
+.section.has-top-bar .container {
+  padding-top: 64px;
+}
+
+.section.has-bottom-bar {
+  padding-bottom: 0;
+}
+
+.section.has-bottom-bar .container {
+  padding-bottom: 64px;
+}
+
+.green-top-bar {
+  width: 100%;
+  height: 110px;
+  background-color: #245943;
+}
+
+.green-bottom-bar {
+  width: 100%;
+  height: 64px;
+  background-color: #245943;
+}
+
+/* Headings */
+.section-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 46px;
+  color: #245943;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.left-title {
+  text-align: left;
+  font-size: 36px;
+}
+
+.center-title {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.section-sub-caps {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 19px;
+  color: #245943;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 0.6px;
+  margin-bottom: 20px;
+}
+
+.section-sub-green {
+  font-size: 17px;
+  font-weight: 700;
+  color: #245943;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.lead-label {
+  font-size: 19px;
+  font-weight: 700;
+  color: #1C1B1A;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.center-subtitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1C1B1A;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.sub-heading {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 19px;
+  color: #245943;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.center-sub {
+  text-align: center;
+}
+
+/* Layout helpers */
+.two-col {
+  display: flex;
+  align-items: center;
+  gap: 54px;
+}
+
+.align-start {
+  align-items: flex-start;
+}
+
+.col-img {
+  flex: 1;
+}
+
+.col-text {
+  flex: 1;
+}
+
+.feature-img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.paper-shadow {
+  width: 100%;
+  box-shadow: 0 24px 34px -14px rgba(0, 0, 0, 0.32);
+}
+
+/* Lists */
+.number-list {
+  padding-left: 26px;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.number-list li {
+  margin-bottom: 14px;
+}
+
+.bullet-list {
+  padding-left: 22px;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.bullet-list li {
+  margin-bottom: 14px;
+}
+
+.dark-text {
+  color: #000000;
+}
+
+/* Slide 4 bottom comparison */
+.create-block {
+  margin-top: 56px;
+}
+
+.text-split {
+  align-items: flex-start;
+  gap: 64px;
+}
+
+.info-col {
+  flex: 1;
+}
+
+.info-col p {
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+/* Slide 5 benefits */
+.benefit-group {
+  margin-bottom: 36px;
+}
+
+.benefit-group:last-child {
+  margin-bottom: 0;
+}
+
+.benefit-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 23px;
+  color: #245943;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.benefit-group p {
+  font-size: 21px;
+  line-height: 1.55;
+  margin-bottom: 6px;
+}
+
+/* Slide 6 roadmap */
+.title-row {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.year-tag {
+  position: absolute;
+  top: 6px;
+  right: 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #1C1B1A;
+}
+
+.roadmap-list p {
+  font-size: 23px;
+  line-height: 1.55;
+  margin-bottom: 14px;
+}
+
+/* Slide 7 AI & IoT */
+.green-banner {
+  background-color: #245943;
+  color: #E9E5DD;
+  text-align: center;
+  padding: 50px 32px;
+  margin-bottom: 34px;
+}
+
+.green-banner h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 1.12;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.three-col {
+  display: flex;
+  gap: 44px;
+  align-items: flex-start;
+}
+
+.ai-box {
+  flex: 1;
+}
+
+.ai-box ul {
+  padding-left: 20px;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+/* Slide 10 Finance */
+.finance-col {
+  flex: 1;
+}
+
+.finance-col p {
+  font-size: 19px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.finance-bottom {
+  max-width: 760px;
+  margin: 44px auto 0;
+}
+
+.finance-bottom p {
+  font-size: 19px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* Slide 11 Xulosa */
+#xulosa {
+  position: relative;
+  background-image: url('images/xulosa-bg.png');
+  background-size: cover;
+  background-position: center;
+  padding: 110px 24px;
+  scroll-margin-top: 68px;
+}
+
+.xulosa-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.xulosa-box {
+  position: relative;
+  z-index: 2;
+  max-width: 1060px;
+  margin: 0 auto;
+  background-color: #245943;
+  color: #E9E5DD;
+  padding: 68px 72px;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.35);
+}
+
+.xulosa-box h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 46px;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 36px;
+}
+
+.xulosa-box ul {
+  padding-left: 24px;
+  font-size: 20px;
+  letter-spacing: 0.8px;
+  line-height: 1.75;
+}
+
+.xulosa-box li {
+  margin-bottom: 14px;
+}
+
+/* Slide 12 Closing */
+.closing-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 38px;
+}
+
+.closing-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 62px;
+  color: #245943;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 42px;
+}
+
+.closing-title span {
+  font-weight: 400;
+}
+
+.closing-img-wrap {
+  max-width: 1060px;
+  margin: 0 auto 38px;
+}
+
+.wide-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center 80%;
+}
+
+.closing-caption {
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+/* Footer */
+#footer {
+  background-color: #245943;
+  color: #E9E5DD;
+  padding: 24px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.back-top {
+  color: #E9E5DD;
+  text-decoration: none;
+  border: 1px solid rgba(233, 229, 221, 0.5);
+  padding: 6px 14px;
+  font-size: 13px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.back-top:hover {
+  background-color: #E9E5DD;
+  color: #245943;
+}
+
+/* Tablet & Mobile responsive */
+@media (max-width: 960px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background-color: #245943;
+    flex-direction: column;
+    padding: 16px 32px 24px;
+    gap: 12px;
+    border-top: 1px solid rgba(233, 229, 221, 0.2);
+  }
+
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .two-col,
+  .three-col {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .hero-banner h1,
+  .hero-year {
+    font-size: 48px;
+  }
+
+  .section-title,
+  .green-banner h2,
+  .closing-title {
+    font-size: 34px;
+  }
+
+  .year-tag {
+    position: static;
+    display: block;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  .xulosa-box {
+    padding: 40px 26px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .hero-top {
+    height: 320px;
+  }
+
+  .hero-banner-wrap {
+    margin-top: -100px;
+  }
+
+  .hero-banner {
+    padding: 32px 20px;
+  }
+
+  .hero-banner h1,
+  .hero-year {
+    font-size: 38px;
+  }
+
+  .number-list,
+  .bullet-list,
+  .roadmap-list p,
+  .benefit-group p,
+  .info-col p,
+  .finance-col p,
+  .finance-bottom p {
+    font-size: 16px;
+  }
+
+  .wide-img {
+    height: 200px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}
